@@ -12,6 +12,6 @@ Python · Odoo 19 · PostgreSQL 16 · Docker · 8 tests TransactionCase (GitHub 
 
 ## Contribution open source
 
-**[OCA/tier-validation #128](https://github.com/OCA/tier-validation/pull/128)** — correctif d'un module de l'Odoo Community Association (validation par paliers, Odoo 19) : un valideur qui suivait déjà un document n'en recevait plus les messages. Revu par un mainteneur du dépôt, ajusté après sa review, puis fusionné en novembre 2026.
+**[OCA/tier-validation #128](https://github.com/OCA/tier-validation/pull/128)** — correctif d'un module de l'Odoo Community Association (validation par paliers, Odoo 19) : un valideur qui suivait déjà un document perdait les types de messages qu'il suivait, comme les discussions. Relu par un mainteneur du dépôt, ajusté après sa revue, puis fusionné en novembre 2026.
 
 Python · Odoo 19 · 3 tests ajoutés à la suite existante (CI de l'OCA)
